@@ -11,5 +11,5 @@ export function Container({ title, children }) {
 
 Container.propTypes = {
   title: PropTypes.string,
-  children: PropTypes.element,
+  children: PropTypes.node,
 };
